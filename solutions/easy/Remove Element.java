@@ -4,14 +4,14 @@
             // Link: https://leetcode.com/problems/remove-element/
 
 class Solution {
-    public int removeElement(int[] arr, int val) {
-        int size=arr.length;
+    public int removeElement(int[] nums, int val) {
+        int n=nums.length;
         int k=0;
-        for(int i=0;i<size;i++){
-            if(arr[i]!=val){
+        for(int i=0;i<n;i++){
+            if(nums[i]!=val){
+                k=k+1;
             }
         }
+        return k;
     }
-                arr[k]=arr[i];
-                k++;
-        return(k);
+                nums[k]=nums[i];
