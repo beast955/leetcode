@@ -3,11 +3,11 @@
             // Language: Python
             // Link: https://leetcode.com/problems/intersection-of-two-arrays/
 
-class Solution:
+class Solution(object):
     def intersection(self, nums1, nums2):
-        set2 = set(nums2)
-        result = set()
-        for num in nums1:
-            if num in set2:
-                result.add(num)
-        return list(result)
+        s=set(nums1)
+        v=set(nums2)
+        z=s.intersection(v)
+        f=list(z)
+        return f
+        
